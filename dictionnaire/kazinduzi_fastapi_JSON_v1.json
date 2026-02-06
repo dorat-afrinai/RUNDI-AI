@@ -1,0 +1,81 @@
+[
+  {
+    "ijambo": "kunywa",
+    "insiguro": "Gufata ikinyobwa ukagishira mu kanwa ukanywa.",
+    "uturorero": ["Abana banywa amata y'akamaro bonkejwe."],
+    "ivyitiranwa": ["gusoma", "gufata ikinyobwa"],
+    "ubwoko bw'ijambo": "irivuga",
+    "imvugo": ["gufata ikinyobwa"],
+    "imvugo zikoreshwa": ["kunywa amazi", "kunywa ikawa"]
+  },
+  {
+    "ijambo": "gukina",
+    "insiguro": "Kwishimisha no gukora ibikorwa by'imyidagaduro.",
+    "uturorero": ["Abana barakina umupira mu kibuga."],
+    "ivyitiranwa": ["kwidagadura"],
+    "ubwoko bw'ijambo": "irivuga",
+    "imvugo": ["kwidagadura"],
+    "imvugo zikoreshwa": ["gukina umupira", "gukina umukino"]
+  },
+
+    {
+        "ijambo": "gukora",
+        "insiguro": "Gushira mu bikorwa ibikorwa bitandukanye, haba mu mirimo canke mu bindi bikorwa.",
+        "uturorero": ["Abakozi bakora akazi kabo neza."],
+        "ivyitiranwa": ["gushira mu bikorwa", "gukora akazi"],
+        "ubwoko bw'ijambo": "irivuga",
+        "imvugo": ["gushira mu bikorwa"],
+        "imvugo zikoreshwa": ["gukora imirimo", "gukora ubushakashatsi"]
+    },
+
+    {
+        "ijambo": "gukora ubushakashatsi",
+        "insiguro": "Kurondera amakuru no kuyasesangura kugira ngo hamenyekane ukuri ku kintu runaka.",
+        "uturorero": ["Abashakashatsi bakora ubushakashatsi ku buzima bw'ibinyabuzima."],
+        "ivyitiranwa": ["kurondera amakuru", "gusesangura"],
+        "ubwoko bw'ijambo": "irivuga",
+        "imvugo": ["gushaka amakuru"],
+        "imvugo zikoreshwa": ["gukora ubushakashatsi ku buzima", "gukora ubushakashatsi ku mico"]
+    },
+
+    {
+        "ijambo": "gukora imirimo",
+        "insiguro": "Gukora ibikorwa vy'umwuga canke ivy'ubudandaji.",
+        "uturorero": ["Abakozi bakora imirimo yabo neza."],
+        "ivyitiranwa": ["gukora akazi", "gukora ibikorwa"],
+        "ubwoko bw'ijambo": "irivuga",
+        "imvugo": ["gukora ibikorwa"],
+        "imvugo zikoreshwa": ["gukora imirimo y'ubudandaji", "gukora imirimo y'uburimyi"]
+    },
+    {
+        "ijambo": "gukora akazi",
+        "insiguro": "Gukora ibikorwa vy'umwuga canke ivy'ubudandaji.",
+        "uturorero": ["Abakozi bakora akazi kabo neza."],
+        "ivyitiranwa": ["gukora imirimo", "gukora ibikorwa"],
+        "ubwoko bw'ijambo": "irivuga",
+        "imvugo": ["gukora ibikorwa"],
+        "imvugo zikoreshwa": ["gukora akazi k'ubudandaji", "gukora akazi k'uburimyi"]
+    },
+
+    {
+        "ijambo": "gukora ibikorwa",
+        "insiguro": "Gushira mu bikorwa ibikorwa bitandukanye, haba mu mirimo canke mu bindi bikorwa.",
+        "uturorero": ["Abakozi bakora ibikorwa vyabo neza."],
+        "ivyitiranwa": ["gukora akazi", "gukora imirimo"],
+        "ubwoko bw'ijambo": "irivuga",
+        "imvugo": ["gukora akazi"],
+        "imvugo zikoreshwa": ["gukora ibikorwa by'ubucuruzi", "gukora ibikorwa by'ubuhinzi"]
+    },
+
+ 
+    {
+      "ijambo": "umwana",
+      "insiguro": "Umwana ni umuntu akiri muto, akiri mu myaka y'ubuto.",
+      "uturorero": ["Umwana arakina mu kibuga.", "Umwana ariga mu ishuri."],
+      "ivyitiranwa": ["umukobwa", "umuhungu"],
+      "ubwoko bw'ijambo": "irivuga",
+      "imvugo": ["umwana w'umuhungu", "umwana w'umukobwa"],
+      "imvugo zikoreshwa": ["umwana w'umuhungu arakina", "umwana w'umukobwa ariga"]
+    }
+
+]

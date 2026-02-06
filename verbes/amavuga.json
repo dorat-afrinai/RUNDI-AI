@@ -1,0 +1,661 @@
+{
+    "kurya" : {
+        "infinitif" : "kurya",
+        "racine" : "rya",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndarya",
+                        "wewe" : "urarya",
+                        "we" : "ararya",
+                        "twebwe" : "turarya",
+                        "mwebwe" : "murarya",
+                        "bobo" : "bararya" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzorya",
+                        "wewe" : "uzorya",
+                        "we" : "azorya",
+                        "twebwe" : "tuzorya",
+                        "mwebwe" : "muzorya",
+                        "bobo" : "bazorya"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nariye",
+                        "wewe" : "wariye",
+                        "we" : "yariye",
+                        "twebwe" : "twariye",
+                        "mwebwe" : "mwariye",
+                        "bobo" : "bariye"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narariye",
+                        "wewe" : "warariye",
+                        "we" : "yarariye",
+                        "twebwe" : "twarariye",
+                        "mwebwe" : "mwarariye",
+                        "bobo" : "barariye"
+            }
+
+    }
+    },
+
+    "kwica" : {
+        "infinitif" : "kwica",
+        "racine" : "ica",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndica",
+                        "wewe" : "urica",
+                        "we" : "arica",
+                        "twebwe" : "turica",
+                        "mwebwe" : "murica",
+                        "bobo" : "barica" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzokwica",
+                        "wewe" : "uzokwica",
+                        "we" : "azokwica",
+                        "twebwe" : "tuzokwica",
+                        "mwebwe" : "muzokwica",
+                        "bobo" : "bazokwica"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nishe",
+                        "wewe" : "wishe",
+                        "we" : "yishe",
+                        "twebwe" : "twishe",
+                        "mwebwe" : "mwishe",
+                        "bobo" : "bishe"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narishe",
+                        "wewe" : "warishe",
+                        "we" : "yarishe",
+                        "twebwe" : "twarishe",
+                        "mwebwe" : "mwarishe",
+                        "bobo" : "barishe"
+            }
+    }
+},
+
+    "gukora" : {
+        "infinitif" : "gukora",
+        "racine" : "kora",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndakora",
+                        "wewe" : "urakora",
+                        "we" : "arakora",
+                        "twebwe" : "turakora",
+                        "mwebwe" : "murakora",
+                        "bobo" : "barakora" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzokora",
+                        "wewe" : "uzokora",
+                        "we" : "azokora",
+                        "twebwe" : "tuzokora",
+                        "mwebwe" : "muzokora",
+                        "bobo" : "bazokora"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nakoze",
+                        "wewe" : "wakoze",
+                        "we" : "yakoze",
+                        "twebwe" : "twakoze",
+                        "mwebwe" : "mwakoze",
+                        "bobo" : "bakoze"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narakoze",
+                        "wewe" : "warakoze",
+                        "we" : "yarakoze",
+                        "twebwe" : "twarakoze",
+                        "mwebwe" : "mwarakoze",
+                        "bobo" : "barakoze"
+            }
+    }
+},
+    
+    "kuvoma" : {
+        "infinitif" : "kuvoma",
+        "racine" : "voma",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndavoma",
+                        "wewe" : "uravoma",
+                        "we" : "aravoma",
+                        "twebwe" : "turavoma",
+                        "mwebwe" : "muravoma",
+                        "bobo" : "baravoma" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzovoma",
+                        "wewe" : "uzovoma",
+                        "we" : "azovoma",
+                        "twebwe" : "tuzovoma",
+                        "mwebwe" : "muzovoma",
+                        "bobo" : "bazovoma"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "navomye",
+                        "wewe" : "wavomye",
+                        "we" : "yavomye",
+                        "twebwe" : "twavomye",
+                        "mwebwe" : "mavomye",
+                        "bobo" : "bavomye"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "naravomye",
+                        "wewe" : "waravomye",
+                        "we" : "yaravomye",
+                        "twebwe" : "twaravomye",
+                        "mwebwe" : "mwaravomye",
+                        "bobo" : "baravomye"
+            }
+    }
+},
+
+    "gusoma" : {
+        "infinitif" : "gusoma",
+        "racine" : "soma",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndasoma",
+                        "wewe" : "urasoma",
+                        "we" : "arasoma",
+                        "twebwe" : "turasoma",
+                        "mwebwe" : "murasoma",
+                        "bobo" : "barasoma" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzosoma",
+                        "wewe" : "uzosoma",
+                        "we" : "azosoma",
+                        "twebwe" : "tuzosoma",
+                        "mwebwe" : "muzosoma",
+                        "bobo" : "bazosoma"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nasomye",
+                        "wewe" : "wasomye",
+                        "we" : "yasomye",
+                        "twebwe" : "twasomye",
+                        "mwebwe" : "masomye",
+                        "bobo" : "basomye"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narasomye",
+                        "wewe" : "warasomye",
+                        "we" : "yarasomye",
+                        "twebwe" : "twarasomye",
+                        "mwebwe" : "mwarasomye",
+                        "bobo" : "barasomye"
+            }
+    }
+},
+    "gukina" : {
+        "infinitif" : "gukina",
+        "racine" : "kina",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndakina",
+                        "wewe" : "urakina",
+                        "we" : "arakina",
+                        "twebwe" : "turakina",
+                        "mwebwe" : "murakina",
+                        "bobo" : "barakina" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzokina",
+                        "wewe" : "uzokina",
+                        "we" : "azokina",
+                        "twebwe" : "tuzokina",
+                        "mwebwe" : "muzokina",
+                        "bobo" : "bazokina"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nakinye",
+                        "wewe" : "wakinye",
+                        "we" : "yakinye",
+                        "twebwe" : "twakinye",
+                        "mwebwe" : "makinye",
+                        "bobo" : "bakinye"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narakinye",
+                        "wewe" : "warakinye",
+                        "we" : "yarakinye",
+                        "twebwe" : "twarakinye",
+                        "mwebwe" : "mwarakinye",
+                        "bobo" : "barakinye"
+            }
+    }
+},
+    "kwiga" : {
+        "infinitif" : "kwiga",
+        "racine" : "iga",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndiga",
+                        "wewe" : "uriga",
+                        "we" : "ariga",
+                        "twebwe" : "turiga",
+                        "mwebwe" : "muriga",
+                        "bobo" : "bariga" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzokwiga",
+                        "wewe" : "uzokwiga",
+                        "we" : "azokwiga",
+                        "twebwe" : "tuzokwiga",
+                        "mwebwe" : "muzokwiga",
+                        "bobo" : "bazokwiga"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nize",
+                        "wewe" : "wize",
+                        "we" : "yize",
+                        "twebwe" : "twize",
+                        "mwebwe" : "mwize",
+                        "bobo" : "bize"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narize",
+                        "wewe" : "warize",
+                        "we" : "yarize",
+                        "twebwe" : "twarize",
+                        "mwebwe" : "mwarize",
+                        "bobo" : "barize"
+            }
+    }
+},
+
+    "gutwenga" : {
+        "infinitif" : "gutwenga",
+        "racine" : "twenga",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndatwenga",
+                        "wewe" : "uratwenga",
+                        "we" : "aratwenga",
+                        "twebwe" : "turatwenga",
+                        "mwebwe" : "muratwenga",
+                        "bobo" : "baratwenga" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzotwenga",
+                        "wewe" : "uzotwenga",
+                        "we" : "azotwenga",
+                        "twebwe" : "tuzotwenga",
+                        "mwebwe" : "muzotwenga",
+                        "bobo" : "bazotwenga"
+        },
+            "kahise k'imptakivi" : {
+                        "jewe" : "natwenze",
+                        "wewe" : "watwenze",
+                        "we" : "yatwenze",
+                        "twebwe" : "twatwenze",
+                        "mwebwe" : "matwenze",
+                        "bobo" : "batwenze"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "naratwenze",
+                        "wewe" : "waratwenze",
+                        "we" : "yaratwenze",
+                        "twebwe" : "twaratwenze",
+                        "mwebwe" : "mwaratwenze",
+                        "bobo" : "baratwenze"
+            }
+
+}
+    },
+
+    "kuraba" : {
+        "infinitif" : "kuraba",
+        "racine" : "raba",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndaraba",
+                        "wewe" : "uraraba",
+                        "we" : "araraba",
+                        "twebwe" : "turaraba",
+                        "mwebwe" : "muraraba",
+                        "bobo" : "bararaba" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzoraba",
+                        "wewe" : "uzoraba",
+                        "we" : "azoraba",
+                        "twebwe" : "tuzoraba",
+                        "mwebwe" : "muzoraba",
+                        "bobo" : "bazoraba"
+            },  
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "naravye",
+                        "wewe" : "waravye",
+                        "we" : "yaravye",
+                        "twebwe" : "twaravye",
+                        "mwebwe" : "mwaravye",
+                        "bobo" : "baravye"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "nararavye",
+                        "wewe" : "wararavye",
+                        "we" : "yararavye",
+                        "twebwe" : "twararavye",
+                        "mwebwe" : "mwararavye",
+                        "bobo" : "barararavye" 
+            }   
+        }
+    },
+
+    "gukerera" : {
+        "infinitif" : "gukerera",
+        "racine" : "kerera",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndakerera",
+                        "wewe" : "urakerera",
+                        "we" : "arakerera",
+                        "twebwe" : "turakerera",
+                        "mwebwe" : "murakerera",
+                        "bobo" : "barakerera" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzokerera",
+                        "wewe" : "uzokerera",
+                        "we" : "azokerera",
+                        "twebwe" : "tuzokerera",
+                        "mwebwe" : "muzokerera",
+                        "bobo" : "bazokerera"
+            },    
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nakereye",
+                        "wewe" : "wakereye",
+                        "we" : "yakereye",
+                        "twebwe" : "twakereye",
+                        "mwebwe" : "mwakereye",
+                        "bobo" : "bakereye"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narakereye",
+                        "wewe" : "warakereye",
+                        "we" : "yarakereye",
+                        "twebwe" : "twarakereye",
+                        "mwebwe" : "mwarakereye",
+                        "bobo" : "barakereye"
+            }
+        }
+    },
+
+    "kubaga" : {
+        "infinitif" : "kubaga",
+        "racine" : "baga",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndabaga",
+                        "wewe" : "urabaga",
+                        "we" : "arabaga",
+                        "twebwe" : "turabaga",
+                        "mwebwe" : "murabaga",
+                        "bobo" : "barabaga" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzobaga",
+                        "wewe" : "uzobaga",
+                        "we" : "azobaga",
+                        "twebwe" : "tuzobaga",
+                        "mwebwe" : "muzobaga",
+                        "bobo" : "bazobaga"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nabaze",
+                        "wewe" : "wabaze",
+                        "we" : "yabaze",
+                        "twebwe" : "twabaze",
+                        "mwebwe" : "mwabaze",
+                        "bobo" : "babaze"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narabaze",
+                        "wewe" : "warabaze",
+                        "we" : "yarabaze",
+                        "twebwe" : "twarabaze",
+                        "mwebwe" : "mwarabaze",
+                        "bobo" : "barabaze"
+            }
+        }
+    },
+
+    
+    "kubaza" : {
+        "infinitif" : "kubaza",
+        "racine" : "baza",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndabaza",
+                        "wewe" : "urabaza",
+                        "we" : "arabaza",
+                        "twebwe" : "turabaza",
+                        "mwebwe" : "murabaza",
+                        "bobo" : "barabaza" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzobaza",
+                        "wewe" : "uzobaza",
+                        "we" : "azobaza",
+                        "twebwe" : "tuzobaza",
+                        "mwebwe" : "muzobaza",
+                        "bobo" : "bazobaza"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nabaze",
+                        "wewe" : "wabaze",
+                        "we" : "yabaze",
+                        "twebwe" : "twabaze",
+                        "mwebwe" : "mwabaze",
+                        "bobo" : "babaze"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narabaze",
+                        "wewe" : "warabaze",
+                        "we" : "yarabaze",
+                        "twebwe" : "twarabaze",
+                        "mwebwe" : "mwarabaze",
+                        "bobo" : "barabaze"
+            }
+        }
+},
+
+    "kwiruka" : {
+        "infinitif" : "kwiruka",
+        "racine" : "ruka",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndiruka",
+                        "wewe" : "uriruka",
+                        "we" : "ariruka",
+                        "twebwe" : "turiruka",
+                        "mwebwe" : "muriruka",
+                        "bobo" : "bariruka" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzokwiruka",
+                        "wewe" : "uzokwiruka",
+                        "we" : "azokwiruka",
+                        "twebwe" : "tuzokwiruka",
+                        "mwebwe" : "muzokwiruka",
+                        "bobo" : "bazokwiruka"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nirutse",
+                        "wewe" : "wirutse",
+                        "we" : "yirutse",
+                        "twebwe" : "twirutse",
+                        "mwebwe" : "mwirutse",
+                        "bobo" : "birutse"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narirutse",
+                        "wewe" : "warirutse",
+                        "we" : "yarirutse",
+                        "twebwe" : "twarirutse",
+                        "mwebwe" : "mwarirutse",
+                        "bobo" : "barirutse"
+            }
+    }
+},
+
+    "gushavura" : {
+        "infinitif" : "gushavura",
+        "racine" : "shavura",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndashavuye",
+                        "wewe" : "urashavuye",
+                        "we" : "arashavuye",
+                        "twebwe" : "turashavuye",
+                        "mwebwe" : "murashavuye",
+                        "bobo" : "barashavuye" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzoshavura",
+                        "wewe" : "uzoshavura",
+                        "we" : "azoshavura",
+                        "twebwe" : "tuzoshavura",
+                        "mwebwe" : "muzoshavura",
+                        "bobo" : "bazoshavura"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "nashavuye",
+                        "wewe" : "washavuye",
+                        "we" : "yashavuye",
+                        "twebwe" : "twashavuye",
+                        "mwebwe" : "mashavuye",
+                        "bobo" : "bashavuye"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "narashavuye",
+                        "wewe" : "warashavuye",
+                        "we" : "yarashavuye",
+                        "twebwe" : "twarashavuye",
+                        "mwebwe" : "mwarashavuye",
+                        "bobo" : "barashavuye"
+            }
+    }
+},
+
+    "kuvuga" : {
+        "infinitif" : "kuvuga",
+        "racine" : "vuga",
+        "categorie" : "verbe d'action",
+
+        "conjugaison" : {
+             "kubu" : {
+                        "jewe" : "ndavuga",
+                        "wewe" : "uravuga",
+                        "we" : "aravuga",
+                        "twebwe" : "turavuga",
+                        "mwebwe" : "muravuga",
+                        "bobo" : "baravuga" 
+        },
+
+            "kazoza" : {
+                        "jewe" : "nzovuga",
+                        "wewe" : "uzovuga",
+                        "we" : "azovuga",
+                        "twebwe" : "tuzovuga",
+                        "mwebwe" : "muzovuga",
+                        "bobo" : "bazovuga"
+            },
+
+            "kahise k'imptakivi" : {
+                        "jewe" : "navuze",
+                        "wewe" : "wavuze",
+                        "we" : "yavuze",
+                        "twebwe" : "twavuze",
+                        "mwebwe" : "mavuze",
+                        "bobo" : "bavuze"
+            },
+
+            "kahise k'indengagihe" : {
+                        "jewe" : "naravuze",
+                        "wewe" : "waravuze",
+                        "we" : "yaravuze",
+                        "twebwe" : "twaravuze",
+                        "mwebwe" : "mwaravuze",
+                        "bobo" : "baravuze"
+            }
+    }
+}
+}
